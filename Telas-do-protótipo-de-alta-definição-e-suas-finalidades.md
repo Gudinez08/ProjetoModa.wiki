@@ -15,6 +15,7 @@ Essa é a tela da home. Ela apresenta um card de cada tema, sendo um card de um 
 
 ![Print Tela Opções](https://github.com/user-attachments/assets/14875aeb-963a-4b88-aaa8-3b61d90adfd9)
 
+Essa é a tela de opções. ela aparece quando clicar nas três barrinhas que ficam no canto superior direito da tela, sua função é apresentar botões que te levam a outras telas
 
 # Tela de tendências:
 
