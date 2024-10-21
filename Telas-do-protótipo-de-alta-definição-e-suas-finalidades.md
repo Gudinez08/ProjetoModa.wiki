@@ -49,21 +49,39 @@ Essa é a tela das marcas. Ela apresenta 3 cards sobre marcas famosas: a Golf Wa
 
 ## Tela da marca Golf Wang:
 
-![Print Tela Golf Wang](https://github.com/user-attachments/assets/85d55fac-f180-4ce1-a2dd-f2e0a1724384)
+![Print Tela Golf Wang](https://github.com/user-attachments/assets/cc7cdba4-a568-4bb7-9c32-a0663ebd06da)
 
-Essa é a tela que fala sobre a marca Golf Wang, falando sobre sua história e quais peças produzem
+Essa é a tela que fala sobre a marca Golf Wang, falando sobre sua história e quais peças produzem. Ela possui um botão na parte inferior que te direciona a tela do criador da marca, chamado Tyler, The Creator
+
+## Tela do criador Tyler, The Creator
+
+![Print Criador Golf Wang](https://github.com/user-attachments/assets/2e3aea05-ed52-4ecf-8fac-abf9dc732ce6)
+
+Essa tela aparece ao clicar no botão da tela da Golf Wang. Ela apresenta sobre a história e importância do criador da marca
 
 ## Tela da marca Chrome Hearts:
 
-![Print Tela Chrome Hearts](https://github.com/user-attachments/assets/35066cea-a806-4555-8dd5-47f98ea62ec7)
+![Print Tela Chrome Hearts](https://github.com/user-attachments/assets/207290d9-b761-4500-97a3-1204d9c5c8b7)
 
-Essa é a tela que fala sobre a marca Chrome Hearts, falando sobre sua história e quais peças produzem
+Essa é a tela que fala sobre a marca Chrome Hearts, falando sobre sua história e quais peças produzem. Ela possui um botão na parte inferior que te direciona a tela do criador da marca, chamado Richard Stark
+
+## Tela do criador Richard Stark:
+
+![Print Criador Chrome Hearts](https://github.com/user-attachments/assets/0bf5a79f-36e2-45db-bbad-affce0b5b00c)
+
+Essa tela aparece ao clicar no botão da tela da Chrome Hearts. Ela apresenta sobre a história e importância do criador da marca
 
 ## Tela da marca Yeezy:
 
-![Print Tela Yeezy](https://github.com/user-attachments/assets/77466c5d-3bc1-40d7-a726-cee9eecdb30c)
+![Print Tela Yeezy](https://github.com/user-attachments/assets/fd235f92-895c-4693-936a-d1d076d43569)
 
-Essa é a tela que fala sobre a marca Yeezy, falando sobre sua história e quais peças produzem
+Essa é a tela que fala sobre a marca Yeezy, falando sobre sua história e quais peças produzem. Ela possui um botão na parte inferior que te direciona a tela do criador da marca, chamado Kanye West
+
+## Tela do criador Kanye West:
+
+![Print Criador Yeezy](https://github.com/user-attachments/assets/49907e91-53ae-4a23-8509-6ce7b7418cd7)
+
+Essa tela aparece ao clicar no botão da tela da Yeezy. Ela apresenta sobre a história e importância do criador da marca
 
 # Tela de artistas:
 
