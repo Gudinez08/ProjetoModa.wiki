@@ -67,7 +67,7 @@ Essa é a tela que fala sobre a marca Chrome Hearts, falando sobre sua história
 
 ## Tela do criador Richard Stark:
 
-![Print Criador Chrome Hearts](https://github.com/user-attachments/assets/0bf5a79f-36e2-45db-bbad-affce0b5b00c)
+![Print Criador Chrome Hearts](https://github.com/user-attachments/assets/12edcb08-8c1c-4f7d-8414-c860e412ed92)
 
 Essa tela aparece ao clicar no botão da tela da Chrome Hearts. Ela apresenta sobre a história e importância do criador da marca
 
