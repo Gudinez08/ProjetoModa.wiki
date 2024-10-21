@@ -1,4 +1,3 @@
-# Telas do protótipo de alta definição e seus widgets:
 
 ## Print da tela de login:
 
