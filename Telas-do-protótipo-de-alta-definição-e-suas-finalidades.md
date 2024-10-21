@@ -93,16 +93,35 @@ Essa é a tela dos artistas. Ela apresenta 3 cards sobre artistas e designers fa
 
 ![Print Tela Virgil Abloh](https://github.com/user-attachments/assets/99dfcc2c-7bf8-4470-b1a1-2410c805e387)
 
-Essa é a tela que fala sobre o designer Virgil Abloh, falando sobre sua história e contribuições
+Essa é a tela que fala sobre o designer Virgil Abloh, falando sobre sua história e contribuições. Ela possui um botão na parte inferior que te direciona a tela que apresenta algumas peças do Virgil
+
+## Tela das peças do Virgil Abloh:
+
+![Peças Virgil](https://github.com/user-attachments/assets/7b8378a3-f2d8-437b-a45e-8f52c8f0e904)
+
+Essa tela apresenta algumas peças desenvolvidas por Virgil Abloh
 
 ## Tela do artista Rick Owens:
 
 ![Print Tela Rick Owens](https://github.com/user-attachments/assets/5c36adf3-4e27-42e4-aeb6-89a2620cd28a)
 
-Essa é a tela que fala sobre o designer Rick Owens, falando sobre sua história e contribuições
+Essa é a tela que fala sobre o designer Rick Owens, falando sobre sua história e contribuições. Ela possui um botão na parte inferior que te direciona a tela que apresenta algumas peças do Rick
+
+## Tela das peças do Rick Owens:
+
+![Peças Rick](https://github.com/user-attachments/assets/00a80588-f293-4c95-bc18-e4a8e3c6b9a0)
+
+Essa tela apresenta algumas peças desenvolvidas por Rick Owens
 
 ##  Tela do artista Alexander McQueen:
 
 ![Print Tela Alexander McQueen](https://github.com/user-attachments/assets/2d1d8628-f2ec-4742-9d0d-76f70876b7df)
 
-Essa é a tela que fala sobre o designer Alexander McQueen, falando sobre sua história e contribuições
+Essa é a tela que fala sobre o designer Alexander McQueen, falando sobre sua história e contribuições. Ela possui um botão na parte inferior que te direciona a tela que apresenta algumas peças do Alexander
+
+## Tela das peças de Alexander Mcqueen:
+
+![Peças Alexander](https://github.com/user-attachments/assets/828b2df0-cf3c-41ec-af1e-b9e176da306c)
+
+
+Essa tela apresenta algumas peças desenvolvidas por Alexander Mcqueen
