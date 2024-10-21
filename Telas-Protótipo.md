@@ -4,11 +4,13 @@
 
 ![Print Tela inicial](https://github.com/user-attachments/assets/e89232ff-f7be-4132-9408-806266cdb454)
 
+Essa é a tela de login, nela o usuário pode escolher pra qual tela irá, podendo escolher entre home, tendências, marcas e artistas
 
 ## Print da tela da home:
 
 ![Print Tela Home](https://github.com/user-attachments/assets/8b611695-847d-4b68-aebd-52bb10e8a129)
 
+Essa é a tela da home. Ela apresenta um card de cada tema, sendo um card de um tendência, um de uma marca e outro de um artista
 
 ## Print da tela de opções:
 
