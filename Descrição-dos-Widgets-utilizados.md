@@ -1,4 +1,4 @@
-# Abaixo segue a legenda/descrição dos widgets apresentados no projeto:
+# Abaixo segue a descrição dos widgets apresentados no projeto:
 
 ***
 
