@@ -35,7 +35,7 @@ Principais parâmetros:
 
 
 ### 4 – IconButton
-Exibe um ícone clicável, usado para abrir um menu no app. Ele pode ser personalizado em termos de ícone e comportamento ao tocar.
+Exibe um ícone clicável, usado para abrir um menu no app. Ele pode ser personalizado em termos de ícone e comportamento ao tocar. Aparecerá no canto direito da AppBar, contendo um ícone de menu, dando acesso à várias seções do app.
 
 Principais parâmetros:
 * icon: Define o ícone que vai ser exibido no botão.
@@ -46,7 +46,7 @@ Principais parâmetros:
 
 
 ### 5 – TextButton
-Botão que exibe um texto e pode ser utilizado para executar ações ao ser pressionado. Melhor opção para botões que não precisam de um estilo elevado como o ElevatedButton.
+Botão que exibe um texto e pode ser utilizado para executar ações ao ser pressionado. Melhor opção para botões que não precisam de um estilo elevado como o ElevatedButton. No app, ele será usado abaixo de imagens e em lugares específicos, redirecionando para o lugar desejado.
 
 Principais parâmetros:
 * onPressed: Função que é chamada quando o botão é pressionado. Se for definida como null, o botão fica desabilitado.
@@ -57,7 +57,7 @@ Principais parâmetros:
 
 
 ### 6 – GestureDetector
-Detecta gestos de toque, permitindo que você adicione interatividade a qualquer widget dentro dele. No caso do app, ele permitirá que as imagens fiquem clicáveis.
+Detecta gestos de toque, permitindo que você adicione interatividade a qualquer widget dentro dele. No caso do app, ele deixará as imagens clicáveis, permitindo tanto o usuário ser levado para nossas redes sociais, quanto as imagens dos itens serem clicáveis. 
 
 Principais parâmetros:
 * onTap: Função chamada quando o widget é tocado.
