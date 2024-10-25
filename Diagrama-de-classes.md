@@ -26,3 +26,11 @@ Em nosso aplicativo, retratamos tendências de moda, marcas e seus fundadores, a
 * fundador: atributo que remete a classe Artista
 * getDescricao() para abrir a descrição da marca
 * getFundador() para mostrar o fundador da marca
+
+## Relacionamentos e Cardinalidade:
+
+* Relacionamento Marca-Peça: É um relacionamento de dependência, pois a Marca depende da Peça.
+* Relacionamento Artista-Peça: É um relacionamento de dependência, pois o Artista depende da Peça.
+* Cardinalidade Marca-Peça e Peça-Marca: É 1 pra N e 1 pra N, pois uma marca pode ter várias peças e várias peças podem ter uma marca.
+* Cardinalidade Artista-Peça e Peça-Artista: 1 pra N e 1 pra 1, pois um artista pode ter várias peças e várias peças só podem ter um artista.
+
