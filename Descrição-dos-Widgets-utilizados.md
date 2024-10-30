@@ -1,4 +1,4 @@
-# Abaixo segue a descrição dos widgets apresentados no projeto:
+# Abaixo segue a descrição dos widgets apresentados no projeto, cada um possui um número que será usado na descrição das telas:
 
 ***
 
