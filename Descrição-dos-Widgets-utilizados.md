@@ -65,3 +65,6 @@ Principais parâmetros:
 
 
 ***
+
+### 7 - Container
+Um container que organiza outros widgets, permitindo alterar dimensões e decorações.
