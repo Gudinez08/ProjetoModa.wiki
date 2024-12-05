@@ -1,5 +1,5 @@
 
-![diagrama classe 2](https://github.com/user-attachments/assets/82cd6404-9bfd-44fd-b192-2d8d669c01cd)
+![image](https://github.com/user-attachments/assets/eab7078f-44f5-4260-a068-dbb6c97c5bde)
 
 Em nosso aplicativo, retratamos tendências de moda, marcas e seus fundadores, artistas/designers e suas peças. Após nossa análise, fizemos um diagrama com 3 classes: Peças, Marca e Artista.
 
@@ -7,30 +7,29 @@ Em nosso aplicativo, retratamos tendências de moda, marcas e seus fundadores, a
 * nomePeca: string para receber o nome das peças; 
 * tendencia: boolean para verificar se a peça é uma tendência ou não; 
 * tipo: string para receber o tipo de peça, ex: calça, tênis, camisa e etc; 
-* imagem: string que recebe o asset da imagem da peça
-* getDescricao() para abrir a descrição da peça
-* getArtista() para mostrar o artista que fez a peça
-* getMarca() para mostrar a marca que fez
+* imagem: string que recebe o asset da imagem da peça;
+* artista: atributo para associar uma peça ao artista que criou ela;
+* marca: atributo para associar uma peça a marca que fabricou ela;
+* getDescricao() para abrir a descrição da peça.
 
 ## Classe Artista com seus atributos e métodos:
 * nomeArtista: string para receber o nome do artista;
 * dataNasc: date para receber a data de nascimento do artista;
 * biografia: string que recebe a biografia do artista;
-* imagem: string que recebe o asset da imagem do artista
-* getDescricao() para abrir a descrição do artista
-* getPecas() para mostrar as peças do artista
+* imagem: string que recebe o asset da imagem do artista;
+* listarPecas() método para listar as peças criadas pelo artista.
 
 ## Classe Marca com seus atributos e métodos:
-* nomeMarca: string que recebe o nome da marca
-* imagem: string que recebe o asset da imagem da marca
-* fundador: atributo que remete a classe Artista
-* getDescricao() para abrir a descrição da marca
-* getFundador() para mostrar o fundador da marca
+* nomeMarca: string que recebe o nome da marca;
+* imagem: string que recebe o asset da imagem da marca;
+* fundador: atributo que remete a classe Artista;
+* getFundador() para mostrar o fundador da marca;
+* listarPecas() método para listar as peças fabricadas pela marca.
 
 ## Relacionamentos e Cardinalidade:
 
-* Relacionamento Marca-Peça: É um relacionamento de dependência, pois a Marca depende da Peça.
-* Relacionamento Artista-Peça: É um relacionamento de dependência, pois o Artista depende da Peça.
-* Cardinalidade Marca-Peça e Peça-Marca: É 1 pra N e 1 pra N, pois uma marca pode ter várias peças e várias peças podem ter uma marca.
-* Cardinalidade Artista-Peça e Peça-Artista: 1 pra N e 1 pra 1, pois um artista pode ter várias peças e várias peças só podem ter um artista.
+* Relacionamento Artista-Pecas: É um relacionamento de agrecação, pois Pecas é uma classe independente que pode existir sem o Artista.
+* Relacionamento Marca-Pecas: É um relacionamento de agrecação, pois Pecas é uma classe independente que pode existir sem a Marca.
+* Cardinalidade Artista-Pecas e Pecas-Artista: Um Artista pode ter várias Pecas, porém uma peca tem somente um Artista.
+* Cardinalidade Marca-Pecas e Pecas-Marca: Uma Marca pode ter várias Pecas, porém uma peca tem somente uma marca.
 
