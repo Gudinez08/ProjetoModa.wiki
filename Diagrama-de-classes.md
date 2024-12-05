@@ -3,7 +3,7 @@
 
 Em nosso aplicativo, retratamos tendências de moda, marcas e seus fundadores, artistas/designers e suas peças. Após nossa análise, fizemos um diagrama com 3 classes: Peças, Marca e Artista.
 
-## Classe Peças com seus atributos e métodos: 
+## Classe Pecas com seus atributos e métodos: 
 * nomePeca: string para receber o nome das peças; 
 * tendencia: boolean para verificar se a peça é uma tendência ou não; 
 * tipo: string para receber o tipo de peça, ex: calça, tênis, camisa e etc; 
